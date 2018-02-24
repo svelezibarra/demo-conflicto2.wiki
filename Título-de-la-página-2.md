@@ -1,0 +1,1 @@
+Este el contenido de la página 2 del Wiki
